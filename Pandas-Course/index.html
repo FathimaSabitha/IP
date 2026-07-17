@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pandas Day 1 - Methods vs Attributes</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<h1>🐼 Pandas Day 1</h1>
+
+<p>Methods vs Attributes</p>
+
+</header>
+
+<nav>
+
+<a href="#goal">Goal</a>
+<a href="#attribute">Attributes</a>
+<a href="#method">Methods</a>
+<a href="#mistakes">Mistakes</a>
+<a href="#quiz">Quiz</a>
+
+</nav>
+
+<div class="container">
+
+
+<section id="attribute" class="card purple">
+
+<h2>📘 What is an Attribute?</h2>
+
+<p>
+
+An attribute gives information about a DataFrame or Series.
+
+</p>
+
+<pre>
+
+df.shape
+
+</pre>
+
+<div class="tip">
+
+❌ No brackets ()
+
+</div>
+
+<table>
+
+<tr>
+
+<th>Attribute</th>
+
+<th>Returns</th>
+
+</tr>
+
+<tr><td>shape</td><td>Rows & Columns</td></tr>
+
+<tr><td>size</td><td>Total Elements</td></tr>
+
+<tr><td>columns</td><td>Column Labels</td></tr>
+
+<tr><td>index</td><td>Row Labels</td></tr>
+
+<tr><td>values</td><td>Only Data</td></tr>
+
+<tr><td>dtypes</td><td>Data Types</td></tr>
+
+<tr><td>T</td><td>Transpose</td></tr>
+
+</table>
+
+</section>
+
+<section id="method" class="card green">
+
+<h2>⚙️ What is a Method?</h2>
+
+<p>
+
+A method performs an operation.
+
+</p>
+
+<pre>
+
+df.head()
+
+</pre>
+
+<div class="tip">
+
+✔ Uses ()
+
+</div>
+
+<table>
+
+<tr>
+
+<th>Method</th>
+
+<th>Purpose</th>
+
+</tr>
+
+<tr><td>head()</td><td>First 5 rows</td></tr>
+
+<tr><td>tail()</td><td>Last 5 rows</td></tr>
+
+<tr><td>count()</td><td>Count non-null values</td></tr>
+
+<tr><td>drop()</td><td>Delete rows/columns</td></tr>
+
+<tr><td>rename()</td><td>Rename labels</td></tr>
+
+<tr><td>info()</td><td>Summary</td></tr>
+
+<tr><td>describe()</td><td>Statistics</td></tr>
+
+<tr><td>sort_values()</td><td>Sorting</td></tr>
+
+</table>
+
+</section>
+
+<section class="card orange">
+
+<h2>⭐ Golden Rule</h2>
+
+<div class="compare">
+
+<div>
+
+<h3>Attribute</h3>
+
+<p>Gives Information</p>
+
+<pre>df.shape</pre>
+
+</div>
+
+<div>
+
+<h3>Method</h3>
+
+<p>Performs Action</p>
+
+<pre>df.head()</pre>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="mistakes" class="card red">
+
+<h2>⚠️ Common Exam Mistakes</h2>
+
+<div class="mistake">
+
+❌ df.shape()
+
+<br>
+
+✅ df.shape
+
+</div>
+
+<div class="mistake">
+
+❌ df.head
+
+<br>
+
+✅ df.head()
+
+</div>
+
+<div class="mistake">
+
+shape → (rows, columns)
+
+<br>
+
+size → rows × columns
+
+</div>
+
+<div class="mistake">
+
+size → All Elements
+
+<br>
+
+count() → Non-null only
+
+</div>
+
+</section>
+
+<section class="card yellow">
+
+<h2>💡 Memory Trick</h2>
+
+<h3>
+
+Methods Move
+
+<br>
+
+Attributes Answer
+
+</h3>
+
+</section>
+
+<section id="quiz" class="card blue">
+
+<h2>🧠 Rapid Fire Quiz</h2>
+
+<div id="question">
+
+Click Next
+
+</div>
+
+<button onclick="nextQuestion()">
+
+Next Question
+
+</button>
+
+</section>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IP Theory Revision</title>
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-blur"></div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>IP Notes</h2>
+            <span>Class XII</span>
+        </div>
+
+        <nav>
+
+            <a href="#q1">Series vs DataFrame</a>
+            <a href="#q2">Size vs Count()</a>
+            <a href="#q3">Attribute vs Method</a>
+            <a href="#q4">What is Series?</a>
+            <a href="#q5">What is DataFrame?</a>
+            <a href="#q6">read_csv() vs to_csv()</a>
+            <a href="#q7">Shape vs Size</a>
+            <a href="#q8">loc vs iloc</a>
+            <a href="#q9">rename() vs drop()</a>
+            <a href="#q10">What is Pandas?</a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main>
+
+        <!-- Hero -->
+
+        <section class="hero">
+
+            <span class="chapter-badge">
+                📘 Chapter Revision
+            </span>
+
+            <h1>
+                Theory Questions
+            </h1>
+
+            <p>
+                Informatics Practices • Class XII • Exam Ready
+            </p>
+
+        </section>
+
+        <!-- ======================= -->
+        <!-- Question 1 -->
+        <!-- ======================= -->
+
+        <section id="q1" class="question-card">
+
+            <div class="question-tag">
+                Question 1
+            </div>
+
+            <h2>
+                Differentiate between Series and DataFrame.
+            </h2>
+
+            <div class="answer-box">
+
+                <h3>Answer</h3>
+
+                <table>
+
+                    <tr>
+                        <th>Series</th>
+                        <th>DataFrame</th>
+                    </tr>
+
+                    <tr>
+                        <td>One-dimensional</td>
+                        <td>Two-dimensional</td>
+                    </tr>
+
+                    <tr>
+                        <td>Single column</td>
+                        <td>Rows and Columns</td>
+                    </tr>
+
+                    <tr>
+                        <td>Stores one sequence of data</td>
+                        <td>Collection of Series</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <div class="tip-card">
+
+                <h4>Exam Tip</h4>
+
+                <p>
+                    Always write at least three differences.
+                </p>
+
+            </div>
+
+            <div class="mistake-card">
+
+                <h4>Common Mistake</h4>
+
+                <p>
+                     write only one point and lose marks.
+                </p>
+
+            </div>
+
+            <div class="memory-card">
+
+                <h4>Memory Trick</h4>
+
+                <p>
+
+                    📄 Series = Single Column
+
+                    <br><br>
+
+                    📊 DataFrame = Excel Table
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ======================= -->
+        <!-- Question 2 -->
+        <!-- ======================= -->
+
+        <section id="q2" class="question-card">
+
+            <div class="question-tag">
+                Question 2
+            </div>
+
+            <h2>
+                Differentiate between size and count().
+            </h2>
+
+            <div class="answer-box">
+
+                <h3>Answer</h3>
+
+                <table>
+
+                    <tr>
+                        <th>size</th>
+                        <th>count()</th>
+                    </tr>
+
+                    <tr>
+                        <td>Attribute</td>
+                        <td>Method</td>
+                    </tr>
+
+                    <tr>
+                        <td>Total number of elements</td>
+                        <td>Returns only non-null values</td>
+                    </tr>
+
+                    <tr>
+                        <td>Includes missing values</td>
+                        <td>Ignores missing values</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <div class="tip-card">
+
+                <h4>Exam Tip</h4>
+
+                <p>
+                    Write "Attribute" and "Method" as the first difference.
+                </p>
+
+            </div>
+
+            <div class="mistake-card">
+
+                <h4>Common Mistake</h4>
+
+                <p>
+                     forget that size has no brackets.
+                </p>
+
+            </div>
+
+            <div class="memory-card">
+
+                <h4>Memory Trick</h4>
+
+                <p>
+
+                    size = Everything
+
+                    <br><br>
+
+                    count() = Only Filled Values
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Placeholder -->
+
+<!-- ======================= -->
+<!-- Question 4 -->
+<!-- ======================= -->
+
+<section id="q4" class="question-card">
+
+    <div class="question-tag">
+        Question 4
+    </div>
+
+    <h2>
+        What is a Series?
+    </h2>
+
+    <div class="answer-box">
+
+        <h3>Answer</h3>
+
+        <p>
+            A <strong>Series</strong> is a one-dimensional labeled array in
+            Pandas that can store data of any type such as integers, strings,
+            or floating-point numbers. Each element has a unique index.
+        </p>
+
+    </div>
+
+    <div class="tip-card">
+
+        <h4>Exam Tip</h4>
+
+        <p>
+            Mention <strong>"one-dimensional"</strong> and
+            <strong>"indexed"</strong>. These are important keywords.
+        </p>
+
+    </div>
+
+    <div class="mistake-card">
+
+        <h4>Common Mistake</h4>
+
+        <p>
+            Students write that a Series has rows and columns.
+            A Series has only one dimension.
+        </p>
+
+    </div>
+
+    <div class="memory-card">
+
+        <h4>Memory Trick</h4>
+
+        <p>
+
+            📄 Series = Single Column
+
+            <br><br>
+
+            One Line → One Dimension
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ======================= -->
+<!-- Question 5 -->
+<!-- ======================= -->
+
+<section id="q5" class="question-card">
+
+    <div class="question-tag">
+        Question 5
+    </div>
+
+    <h2>
+        What is a DataFrame?
+    </h2>
+
+    <div class="answer-box">
+
+        <h3>Answer</h3>
+
+        <p>
+
+            A <strong>DataFrame</strong> is a two-dimensional labeled data
+            structure consisting of rows and columns. It is similar to an
+            Excel worksheet and is used to store and manipulate tabular data.
+
+        </p>
+
+    </div>
+
+    <div class="tip-card">
+
+        <h4>Exam Tip</h4>
+
+        <p>
+            Write "Two-dimensional" and "Rows & Columns" to score full marks.
+        </p>
+
+    </div>
+
+    <div class="mistake-card">
+
+        <h4>Common Mistake</h4>
+
+        <p>
+            Many students write that DataFrame stores only one column.
+            It stores multiple columns.
+        </p>
+
+    </div>
+
+    <div class="memory-card">
+
+        <h4>Memory Trick</h4>
+
+        <p>
+
+            📊 DataFrame = Excel Sheet
+
+            <br><br>
+
+            Table = Rows + Columns
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ======================= -->
+<!-- Question 6 -->
+<!-- ======================= -->
+
+<section id="q6" class="question-card">
+
+    <div class="question-tag">
+        Question 6
+    </div>
+
+    <h2>
+        Differentiate between read_csv() and to_csv().
+    </h2>
+
+    <div class="answer-box">
+
+        <h3>Answer</h3>
+
+        <table>
+
+            <tr>
+                <th>read_csv()</th>
+                <th>to_csv()</th>
+            </tr>
+
+            <tr>
+                <td>Reads data from a CSV file.</td>
+                <td>Writes DataFrame to a CSV file.</td>
+            </tr>
+
+            <tr>
+                <td>Used for importing data.</td>
+                <td>Used for exporting data.</td>
+            </tr>
+
+            <tr>
+                <td>Returns a DataFrame.</td>
+                <td>Creates or saves a CSV file.</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="tip-card">
+
+        <h4>Exam Tip</h4>
+
+        <p>
+            The examiner expects the words <strong>Import</strong> and
+            <strong>Export</strong>. Always include them.
+        </p>
+
+    </div>
+
+    <div class="mistake-card">
+
+        <h4>Common Mistake</h4>
+
+        <p>
+            Students often confuse which function reads the file and which
+            function saves the file.
+        </p>
+
+    </div>
+
+    <div class="memory-card">
+
+        <h4>Memory Trick</h4>
+
+        <p>
+
+            📥 read_csv() → Bring data inside Python
+
+            <br><br>
+
+            📤 to_csv() → Send data outside Python
+
+        </p>
+
+    </div>
+
+</section>
+<!-- ======================= -->
+<!-- Question 7 -->
+<!-- ======================= -->
+
+<section id="q7" class="question-card">
+
+    <div class="question-tag">
+        Question 7
+    </div>
+
+    <h2>
+        Differentiate between shape and size.
+    </h2>
+
+    <div class="answer-box">
+
+        <h3>Answer</h3>
+
+        <table>
+
+            <tr>
+                <th>shape</th>
+                <th>size</th>
+            </tr>
+
+            <tr>
+                <td>Attribute</td>
+                <td>Attribute</td>
+            </tr>
+
+            <tr>
+                <td>Returns number of rows and columns.</td>
+                <td>Returns total number of elements.</td>
+            </tr>
+
+            <tr>
+                <td>Returns a tuple.</td>
+                <td>Returns an integer.</td>
+            </tr>
+
+            <tr>
+                <td>Example: (4,3)</td>
+                <td>Example: 12</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="tip-card">
+
+        <h4>Exam Tip</h4>
+
+        <p>
+            Remember that <strong>shape</strong> returns a tuple, while
+            <strong>size</strong> returns a single integer.
+        </p>
+
+    </div>
+
+    <div class="mistake-card">
+
+        <h4>Common Mistake</h4>
+
+        <p>
+            Students often think shape gives the total number of values.
+            It actually gives the number of rows and columns.
+        </p>
+
+    </div>
+
+    <div class="memory-card">
+
+        <h4>Memory Trick</h4>
+
+        <p>
+
+            📐 Shape = Structure
+
+            <br><br>
+
+            🔢 Size = Total Values
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ======================= -->
+<!-- Question 8 -->
+<!-- ======================= -->
+
+<section id="q8" class="question-card">
+
+    <div class="question-tag">
+        Question 8
+    </div>
+
+    <h2>
+        Differentiate between loc and iloc.
+    </h2>
+
+    <div class="answer-box">
+
+        <h3>Answer</h3>
+
+        <table>
+
+            <tr>
+                <th>loc</th>
+                <th>iloc</th>
+            </tr>
+
+            <tr>
+                <td>Selects data using labels.</td>
+                <td>Selects data using index positions.</td>
+            </tr>
+
+            <tr>
+                <td>Uses row and column names.</td>
+                <td>Uses integer index numbers.</td>
+            </tr>
+
+            <tr>
+                <td>Example: df.loc["A"]</td>
+                <td>Example: df.iloc[0]</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="tip-card">
+
+        <h4>Exam Tip</h4>
+
+        <p>
+            Always write one example for both <strong>loc</strong> and
+            <strong>iloc</strong>.
+        </p>
+
+    </div>
+
+    <div class="mistake-card">
+
+        <h4>Common Mistake</h4>
+
+        <p>
+            Students confuse labels with index numbers.
+        </p>
+
+    </div>
+
+    <div class="memory-card">
+
+        <h4>Memory Trick</h4>
+
+        <p>
+
+            🏷️ loc → Label
+
+            <br><br>
+
+            🔢 iloc → Integer Location
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ======================= -->
+<!-- Question 9 -->
+<!-- ======================= -->
+
+<section id="q9" class="question-card">
+
+    <div class="question-tag">
+        Question 9
+    </div>
+
+    <h2>
+        Differentiate between rename() and drop().
+    </h2>
+
+    <div class="answer-box">
+
+        <h3>Answer</h3>
+
+        <table>
+
+            <tr>
+                <th>rename()</th>
+                <th>drop()</th>
+            </tr>
+
+            <tr>
+                <td>Changes row or column names.</td>
+                <td>Deletes rows or columns.</td>
+            </tr>
+
+            <tr>
+                <td>Data remains unchanged.</td>
+                <td>Data is removed permanently.</td>
+            </tr>
+
+            <tr>
+                <td>Used for renaming.</td>
+                <td>Used for deleting unwanted data.</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="tip-card">
+
+        <h4>Exam Tip</h4>
+
+        <p>
+            Mention that <strong>rename()</strong> only changes names,
+            whereas <strong>drop()</strong> removes data.
+        </p>
+
+    </div>
+
+    <div class="mistake-card">
+
+        <h4>Common Mistake</h4>
+
+        <p>
+            Students think rename() deletes a column. It only changes its name.
+        </p>
+
+    </div>
+
+    <div class="memory-card">
+
+        <h4>Memory Trick</h4>
+
+        <p>
+
+            ✏️ rename() = Change Name
+
+            <br><br>
+
+            🗑️ drop() = Delete
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ======================= -->
+<!-- Question 10 -->
+<!-- ======================= -->
+
+<section id="q10" class="question-card">
+
+    <div class="question-tag">
+        Question 10
+    </div>
+
+    <h2>
+        What is Pandas? Mention any four features.
+    </h2>
+
+    <div class="answer-box">
+
+        <h3>Answer</h3>
+
+        <p>
+
+            <strong>Pandas</strong> is an open-source Python library used for
+            data analysis, data manipulation and handling structured data
+            efficiently.
+
+        </p>
+
+        <br>
+
+        <h3>Features</h3>
+
+        <ul>
+
+            <li>Supports Series and DataFrame.</li>
+
+            <li>Easy data cleaning and manipulation.</li>
+
+            <li>Reads and writes CSV and Excel files.</li>
+
+            <li>Fast and efficient for large datasets.</li>
+
+            <li>Provides powerful indexing and filtering.</li>
+
+            <li>Handles missing values easily.</li>
+
+        </ul>
+
+    </div>
+
+    <div class="tip-card">
+
+        <h4>Exam Tip</h4>
+
+        <p>
+            Write the definition first, then list at least four features as
+            bullet points.
+        </p>
+
+    </div>
+
+    <div class="mistake-card">
+
+        <h4>Common Mistake</h4>
+
+        <p>
+            Many students write only the features and forget the definition,
+            losing marks.
+        </p>
+
+    </div>
+
+    <div class="memory-card">
+
+        <h4>Memory Trick</h4>
+
+        <p>
+
+            🐼 Pandas = Python + Data Analysis
+
+            <br><br>
+
+            Think: CSV → DataFrame → Analysis
+
+        </p>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- Floating Button -->
+
+    <button class="top-button">
+
+        ↑
+
+    </button>
+
+    <script src="script.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
